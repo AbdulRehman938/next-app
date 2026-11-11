@@ -5,10 +5,10 @@
   "type": "module",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "node api.js && nodemon",
-    "dev:tsx": "node api.js && tsx watch src/server.ts",
-    "build": "node api.js && tsc -p tsconfig.json",
-    "start": "node api.js && node dist/server.js",
+    "dev": "node init && nodemon",
+    "dev:tsx": "node init && tsx watch src/server.ts",
+    "build": "node init && tsc -p tsconfig.json",
+    "start": "node init && node dist/server.js",
     "lint": "echo \"Add backend lint config when needed\""
   },
   "nodemonConfig": {
